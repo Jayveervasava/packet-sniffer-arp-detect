@@ -1,6 +1,6 @@
 # Basic Packet Sniffer + ARP Spoofing Detector
 
-[![tests](https://github.com/jayveerv/packet-sniffer-arp-detect/actions/workflows/tests.yml/badge.svg)](https://github.com/jayveerv/packet-sniffer-arp-detect/actions/workflows/tests.yml)
+[![tests](https://github.com/jayveervasava/packet-sniffer-arp-detect/actions/workflows/tests.yml/badge.svg)](https://github.com/jayveervasava/packet-sniffer-arp-detect/actions/workflows/tests.yml)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![Scapy](https://img.shields.io/badge/scapy-2.5%2B-orange)
 ![License](https://img.shields.io/badge/license-MIT-green)
