@@ -211,3 +211,27 @@ The hosted demo runs in public mode: live capture is off, uploads are limited to
 ## License
 
 [MIT](LICENSE) &copy; 2026 Jayveer Vasava
+
+
+## v2: benchmark and new rule (Dec 2026)
+
+v2 adds **Repeated unsolicited replies** (Medium): the same MAC sending 3+ unsolicited is-at replies
+for one IP within 60 s. Poisoning tools re-send replies to keep caches poisoned; real hosts answer requests.
+
+`experiments/benchmark.py` simulates 16 labelled scenarios (8 benign, 8 attack) x 50 random networks =
+800 runs and 639,614 ARP messages, entirely in memory (nothing is sent on a network), and compares
+four detectors. `experiments/pcaps/` has one example capture per scenario for the dashboard.
+
+| Detector | Attack runs detected | Benign runs with a false alarm |
+|---|---|---|
+| v1 | 75.0% | 25.0% |
+| **v2** | **100.0%** | 27.3% |
+| arpwatch-like (any IP-MAC change) | 69.0% | 29.8% |
+| Static gateway entry | 62.5% | 12.5% |
+
+v2 closes two blind spots of v1 (takeover after 5 min of silence, and poisoning before the real owner
+speaks). Every IP-MAC detector still alarms on a replaced network card and on gateway failover without
+a virtual MAC, and the new rule cannot tell an attacker that re-poisons every <30 s from a device that
+announces itself that often (`experiments/sweep.py`). Whitelist such devices.
+
+Reproduce: `python experiments/benchmark.py 50 && python experiments/analyse.py && python experiments/sweep.py && python experiments/figures.py`

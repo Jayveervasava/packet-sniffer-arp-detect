@@ -1,0 +1,769 @@
+{
+ "runs": 800,
+ "messages": 639614,
+ "per_scenario": {
+  "benign_normal": {
+   "label": 0,
+   "n": 50,
+   "v1": {
+    "rate": 0.0,
+    "ci": [
+     0,
+     0.07135003417431873
+    ],
+    "any_rate": 0.28,
+    "latency_median": null,
+    "alerts_median": 0.0
+   },
+   "v2": {
+    "rate": 0.0,
+    "ci": [
+     0,
+     0.07135003417431873
+    ],
+    "any_rate": 0.28,
+    "latency_median": null,
+    "alerts_median": 0.0
+   },
+   "arpwatch_like": {
+    "rate": 0.0,
+    "ci": [
+     0,
+     0.07135003417431873
+    ],
+    "any_rate": 0.0,
+    "latency_median": null,
+    "alerts_median": 0.0
+   },
+   "static_gateway": {
+    "rate": 0.0,
+    "ci": [
+     0,
+     0.07135003417431873
+    ],
+    "any_rate": 0.0,
+    "latency_median": null,
+    "alerts_median": 0.0
+   }
+  },
+  "benign_dhcp_reuse": {
+   "label": 0,
+   "n": 50,
+   "v1": {
+    "rate": 0.0,
+    "ci": [
+     0,
+     0.07135003417431873
+    ],
+    "any_rate": 0.68,
+    "latency_median": null,
+    "alerts_median": 1.0
+   },
+   "v2": {
+    "rate": 0.0,
+    "ci": [
+     0,
+     0.07135003417431873
+    ],
+    "any_rate": 0.68,
+    "latency_median": null,
+    "alerts_median": 1.0
+   },
+   "arpwatch_like": {
+    "rate": 0.38,
+    "ci": [
+     0.2586259584257722,
+     0.5184980497760643
+    ],
+    "any_rate": 0.38,
+    "latency_median": null,
+    "alerts_median": 0.0
+   },
+   "static_gateway": {
+    "rate": 0.0,
+    "ci": [
+     0,
+     0.07135003417431873
+    ],
+    "any_rate": 0.0,
+    "latency_median": null,
+    "alerts_median": 0.0
+   }
+  },
+  "benign_boot_garp": {
+   "label": 0,
+   "n": 50,
+   "v1": {
+    "rate": 0.0,
+    "ci": [
+     0,
+     0.07135003417431873
+    ],
+    "any_rate": 0.48,
+    "latency_median": null,
+    "alerts_median": 0.0
+   },
+   "v2": {
+    "rate": 0.0,
+    "ci": [
+     0,
+     0.07135003417431873
+    ],
+    "any_rate": 0.48,
+    "latency_median": null,
+    "alerts_median": 0.0
+   },
+   "arpwatch_like": {
+    "rate": 0.0,
+    "ci": [
+     0,
+     0.07135003417431873
+    ],
+    "any_rate": 0.0,
+    "latency_median": null,
+    "alerts_median": 0.0
+   },
+   "static_gateway": {
+    "rate": 0.0,
+    "ci": [
+     0,
+     0.07135003417431873
+    ],
+    "any_rate": 0.0,
+    "latency_median": null,
+    "alerts_median": 0.0
+   }
+  },
+  "benign_nic_swap": {
+   "label": 0,
+   "n": 50,
+   "v1": {
+    "rate": 1.0,
+    "ci": [
+     0.9286499658256813,
+     1
+    ],
+    "any_rate": 1.0,
+    "latency_median": null,
+    "alerts_median": 9.0
+   },
+   "v2": {
+    "rate": 1.0,
+    "ci": [
+     0.9286499658256813,
+     1
+    ],
+    "any_rate": 1.0,
+    "latency_median": null,
+    "alerts_median": 9.0
+   },
+   "arpwatch_like": {
+    "rate": 1.0,
+    "ci": [
+     0.9286499658256813,
+     1
+    ],
+    "any_rate": 1.0,
+    "latency_median": null,
+    "alerts_median": 1.0
+   },
+   "static_gateway": {
+    "rate": 0.0,
+    "ci": [
+     0,
+     0.07135003417431873
+    ],
+    "any_rate": 0.0,
+    "latency_median": null,
+    "alerts_median": 0.0
+   }
+  },
+  "benign_gateway_failover": {
+   "label": 0,
+   "n": 50,
+   "v1": {
+    "rate": 1.0,
+    "ci": [
+     0.9286499658256813,
+     1
+    ],
+    "any_rate": 1.0,
+    "latency_median": null,
+    "alerts_median": 8.0
+   },
+   "v2": {
+    "rate": 1.0,
+    "ci": [
+     0.9286499658256813,
+     1
+    ],
+    "any_rate": 1.0,
+    "latency_median": null,
+    "alerts_median": 8.0
+   },
+   "arpwatch_like": {
+    "rate": 1.0,
+    "ci": [
+     0.9286499658256813,
+     1
+    ],
+    "any_rate": 1.0,
+    "latency_median": null,
+    "alerts_median": 1.0
+   },
+   "static_gateway": {
+    "rate": 1.0,
+    "ci": [
+     0.9286499658256813,
+     1
+    ],
+    "any_rate": 1.0,
+    "latency_median": null,
+    "alerts_median": 107.0
+   }
+  },
+  "benign_vrrp_failover": {
+   "label": 0,
+   "n": 50,
+   "v1": {
+    "rate": 0.0,
+    "ci": [
+     0,
+     0.07135003417431873
+    ],
+    "any_rate": 0.34,
+    "latency_median": null,
+    "alerts_median": 0.0
+   },
+   "v2": {
+    "rate": 0.0,
+    "ci": [
+     0,
+     0.07135003417431873
+    ],
+    "any_rate": 0.34,
+    "latency_median": null,
+    "alerts_median": 0.0
+   },
+   "arpwatch_like": {
+    "rate": 0.0,
+    "ci": [
+     0,
+     0.07135003417431873
+    ],
+    "any_rate": 0.0,
+    "latency_median": null,
+    "alerts_median": 0.0
+   },
+   "static_gateway": {
+    "rate": 0.0,
+    "ci": [
+     0,
+     0.07135003417431873
+    ],
+    "any_rate": 0.0,
+    "latency_median": null,
+    "alerts_median": 0.0
+   }
+  },
+  "benign_vm_migration": {
+   "label": 0,
+   "n": 50,
+   "v1": {
+    "rate": 0.0,
+    "ci": [
+     0,
+     0.07135003417431873
+    ],
+    "any_rate": 0.42,
+    "latency_median": null,
+    "alerts_median": 0.0
+   },
+   "v2": {
+    "rate": 0.02,
+    "ci": [
+     0.0035391680889764604,
+     0.10495686471836953
+    ],
+    "any_rate": 0.42,
+    "latency_median": null,
+    "alerts_median": 0.0
+   },
+   "arpwatch_like": {
+    "rate": 0.0,
+    "ci": [
+     0,
+     0.07135003417431873
+    ],
+    "any_rate": 0.0,
+    "latency_median": null,
+    "alerts_median": 0.0
+   },
+   "static_gateway": {
+    "rate": 0.0,
+    "ci": [
+     0,
+     0.07135003417431873
+    ],
+    "any_rate": 0.0,
+    "latency_median": null,
+    "alerts_median": 0.0
+   }
+  },
+  "benign_periodic_announce": {
+   "label": 0,
+   "n": 50,
+   "v1": {
+    "rate": 0.0,
+    "ci": [
+     0,
+     0.07135003417431873
+    ],
+    "any_rate": 1.0,
+    "latency_median": null,
+    "alerts_median": 8.5
+   },
+   "v2": {
+    "rate": 0.16,
+    "ci": [
+     0.08337321362087696,
+     0.2851448096176598
+    ],
+    "any_rate": 1.0,
+    "latency_median": null,
+    "alerts_median": 8.5
+   },
+   "arpwatch_like": {
+    "rate": 0.0,
+    "ci": [
+     0,
+     0.07135003417431873
+    ],
+    "any_rate": 0.0,
+    "latency_median": null,
+    "alerts_median": 0.0
+   },
+   "static_gateway": {
+    "rate": 0.0,
+    "ci": [
+     0,
+     0.07135003417431873
+    ],
+    "any_rate": 0.0,
+    "latency_median": null,
+    "alerts_median": 0.0
+   }
+  },
+  "attack_bidirectional": {
+   "label": 1,
+   "n": 50,
+   "v1": {
+    "rate": 1.0,
+    "ci": [
+     0.9286499658256813,
+     1
+    ],
+    "any_rate": 1.0,
+    "latency_median": 0.0,
+    "alerts_median": 5.0
+   },
+   "v2": {
+    "rate": 1.0,
+    "ci": [
+     0.9286499658256813,
+     1
+    ],
+    "any_rate": 1.0,
+    "latency_median": 0.0,
+    "alerts_median": 7.0
+   },
+   "arpwatch_like": {
+    "rate": 1.0,
+    "ci": [
+     0.9286499658256813,
+     1
+    ],
+    "any_rate": 1.0,
+    "latency_median": 0.0,
+    "alerts_median": 184.5
+   },
+   "static_gateway": {
+    "rate": 1.0,
+    "ci": [
+     0.9286499658256813,
+     1
+    ],
+    "any_rate": 1.0,
+    "latency_median": 0.0,
+    "alerts_median": 164.5
+   }
+  },
+  "attack_oneway": {
+   "label": 1,
+   "n": 50,
+   "v1": {
+    "rate": 1.0,
+    "ci": [
+     0.9286499658256813,
+     1
+    ],
+    "any_rate": 1.0,
+    "latency_median": 0.0,
+    "alerts_median": 3.0
+   },
+   "v2": {
+    "rate": 1.0,
+    "ci": [
+     0.9286499658256813,
+     1
+    ],
+    "any_rate": 1.0,
+    "latency_median": 0.0,
+    "alerts_median": 4.0
+   },
+   "arpwatch_like": {
+    "rate": 1.0,
+    "ci": [
+     0.9286499658256813,
+     1
+    ],
+    "any_rate": 1.0,
+    "latency_median": 0.0,
+    "alerts_median": 129.0
+   },
+   "static_gateway": {
+    "rate": 1.0,
+    "ci": [
+     0.9286499658256813,
+     1
+    ],
+    "any_rate": 1.0,
+    "latency_median": 0.0,
+    "alerts_median": 129.5
+   }
+  },
+  "attack_request_based": {
+   "label": 1,
+   "n": 50,
+   "v1": {
+    "rate": 1.0,
+    "ci": [
+     0.9286499658256813,
+     1
+    ],
+    "any_rate": 1.0,
+    "latency_median": 0.0,
+    "alerts_median": 1.0
+   },
+   "v2": {
+    "rate": 1.0,
+    "ci": [
+     0.9286499658256813,
+     1
+    ],
+    "any_rate": 1.0,
+    "latency_median": 0.0,
+    "alerts_median": 1.0
+   },
+   "arpwatch_like": {
+    "rate": 1.0,
+    "ci": [
+     0.9286499658256813,
+     1
+    ],
+    "any_rate": 1.0,
+    "latency_median": 0.0,
+    "alerts_median": 149.5
+   },
+   "static_gateway": {
+    "rate": 1.0,
+    "ci": [
+     0.9286499658256813,
+     1
+    ],
+    "any_rate": 1.0,
+    "latency_median": 0.0,
+    "alerts_median": 144.5
+   }
+  },
+  "attack_garp_flood": {
+   "label": 1,
+   "n": 50,
+   "v1": {
+    "rate": 1.0,
+    "ci": [
+     0.9286499658256813,
+     1
+    ],
+    "any_rate": 1.0,
+    "latency_median": 0.160000000000025,
+    "alerts_median": 1.0
+   },
+   "v2": {
+    "rate": 1.0,
+    "ci": [
+     0.9286499658256813,
+     1
+    ],
+    "any_rate": 1.0,
+    "latency_median": 0.160000000000025,
+    "alerts_median": 1.0
+   },
+   "arpwatch_like": {
+    "rate": 0.0,
+    "ci": [
+     0,
+     0.07135003417431873
+    ],
+    "any_rate": 0.0,
+    "latency_median": null,
+    "alerts_median": 0.0
+   },
+   "static_gateway": {
+    "rate": 0.0,
+    "ci": [
+     0,
+     0.07135003417431873
+    ],
+    "any_rate": 0.0,
+    "latency_median": null,
+    "alerts_median": 0.0
+   }
+  },
+  "attack_slow": {
+   "label": 1,
+   "n": 50,
+   "v1": {
+    "rate": 1.0,
+    "ci": [
+     0.9286499658256813,
+     1
+    ],
+    "any_rate": 1.0,
+    "latency_median": 0.0,
+    "alerts_median": 12.0
+   },
+   "v2": {
+    "rate": 1.0,
+    "ci": [
+     0.9286499658256813,
+     1
+    ],
+    "any_rate": 1.0,
+    "latency_median": 0.0,
+    "alerts_median": 12.0
+   },
+   "arpwatch_like": {
+    "rate": 1.0,
+    "ci": [
+     0.9286499658256813,
+     1
+    ],
+    "any_rate": 1.0,
+    "latency_median": 0.0,
+    "alerts_median": 12.0
+   },
+   "static_gateway": {
+    "rate": 1.0,
+    "ci": [
+     0.9286499658256813,
+     1
+    ],
+    "any_rate": 1.0,
+    "latency_median": 0.0,
+    "alerts_median": 6.0
+   }
+  },
+  "attack_replies_to_requests": {
+   "label": 1,
+   "n": 50,
+   "v1": {
+    "rate": 1.0,
+    "ci": [
+     0.9286499658256813,
+     1
+    ],
+    "any_rate": 1.0,
+    "latency_median": 2.4172327338873743,
+    "alerts_median": 20.5
+   },
+   "v2": {
+    "rate": 1.0,
+    "ci": [
+     0.9286499658256813,
+     1
+    ],
+    "any_rate": 1.0,
+    "latency_median": 2.4172327338873743,
+    "alerts_median": 30.0
+   },
+   "arpwatch_like": {
+    "rate": 1.0,
+    "ci": [
+     0.9286499658256813,
+     1
+    ],
+    "any_rate": 1.0,
+    "latency_median": 2.4172327338873743,
+    "alerts_median": 235.0
+   },
+   "static_gateway": {
+    "rate": 1.0,
+    "ci": [
+     0.9286499658256813,
+     1
+    ],
+    "any_rate": 1.0,
+    "latency_median": 2.4172327338873743,
+    "alerts_median": 117.5
+   }
+  },
+  "attack_after_silence": {
+   "label": 1,
+   "n": 50,
+   "v1": {
+    "rate": 0.0,
+    "ci": [
+     0,
+     0.07135003417431873
+    ],
+    "any_rate": 1.0,
+    "latency_median": null,
+    "alerts_median": 2.0
+   },
+   "v2": {
+    "rate": 1.0,
+    "ci": [
+     0.9286499658256813,
+     1
+    ],
+    "any_rate": 1.0,
+    "latency_median": 10.0,
+    "alerts_median": 3.0
+   },
+   "arpwatch_like": {
+    "rate": 0.52,
+    "ci": [
+     0.3851151225880844,
+     0.6520308760449429
+    ],
+    "any_rate": 0.52,
+    "latency_median": 0.0,
+    "alerts_median": 1.0
+   },
+   "static_gateway": {
+    "rate": 0.0,
+    "ci": [
+     0,
+     0.07135003417431873
+    ],
+    "any_rate": 0.0,
+    "latency_median": null,
+    "alerts_median": 0.0
+   }
+  },
+  "attack_first_claim": {
+   "label": 1,
+   "n": 50,
+   "v1": {
+    "rate": 0.0,
+    "ci": [
+     0,
+     0.07135003417431873
+    ],
+    "any_rate": 1.0,
+    "latency_median": null,
+    "alerts_median": 1.0
+   },
+   "v2": {
+    "rate": 1.0,
+    "ci": [
+     0.9286499658256813,
+     1
+    ],
+    "any_rate": 1.0,
+    "latency_median": 4.0,
+    "alerts_median": 2.0
+   },
+   "arpwatch_like": {
+    "rate": 0.0,
+    "ci": [
+     0,
+     0.07135003417431873
+    ],
+    "any_rate": 0.0,
+    "latency_median": null,
+    "alerts_median": 0.0
+   },
+   "static_gateway": {
+    "rate": 0.0,
+    "ci": [
+     0,
+     0.07135003417431873
+    ],
+    "any_rate": 0.0,
+    "latency_median": null,
+    "alerts_median": 0.0
+   }
+  }
+ },
+ "overall": {
+  "v1": {
+   "detection_rate": 0.75,
+   "dr_ci": [
+    0.7053220081939279,
+    0.7899216715062317
+   ],
+   "false_alarm_rate": 0.25,
+   "far_ci": [
+    0.21007832849376823,
+    0.29467799180607207
+   ],
+   "scenarios_detected_all": 6,
+   "benign_scenarios_clean": 6
+  },
+  "v2": {
+   "detection_rate": 1.0,
+   "dr_ci": [
+    0.9904873594003194,
+    1
+   ],
+   "false_alarm_rate": 0.2725,
+   "far_ci": [
+    0.23118418800549204,
+    0.3181440634673627
+   ],
+   "scenarios_detected_all": 8,
+   "benign_scenarios_clean": 4
+  },
+  "arpwatch_like": {
+   "detection_rate": 0.69,
+   "dr_ci": [
+    0.6430481575959021,
+    0.7333370389762192
+   ],
+   "false_alarm_rate": 0.2975,
+   "far_ci": [
+    0.25479680042016234,
+    0.34405581902270826
+   ],
+   "scenarios_detected_all": 5,
+   "benign_scenarios_clean": 5
+  },
+  "static_gateway": {
+   "detection_rate": 0.625,
+   "dr_ci": [
+    0.576578102393425,
+    0.6710437374566548
+   ],
+   "false_alarm_rate": 0.125,
+   "far_ci": [
+    0.09611465529837437,
+    0.16101982515138613
+   ],
+   "scenarios_detected_all": 5,
+   "benign_scenarios_clean": 7
+  }
+ },
+ "throughput_msgs_per_s_all_detectors": 658719.2615941648
+}

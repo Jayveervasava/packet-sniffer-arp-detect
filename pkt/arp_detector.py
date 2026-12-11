@@ -9,6 +9,11 @@ Checks:
                                                                                     it also changes a mapping)
   * IP reassigned        a different MAC takes an IP that was silent for longer than
                          `stale_after` seconds (normal DHCP reuse)                  (Low)
+  * Repeated unsolicited replies (v2)  the same MAC sends `repeat_threshold` or more
+                         unsolicited is-at replies for one IP within `repeat_window`
+                         seconds. Real hosts answer requests; poisoning tools repeat
+                         replies to keep caches poisoned. Catches attacks that start
+                         after the IP went silent or before the real owner spoke.  (Medium)
 
 All alerts are mapped to MITRE ATT&CK T1557.002 (ARP Cache Poisoning).
 False positives are reduced with a trusted IP-MAC whitelist, configurable thresholds,
@@ -24,13 +29,16 @@ SEVERITY_ORDER = {"High": 3, "Medium": 2, "Low": 1}
 
 class ArpDetector:
     def __init__(self, whitelist=None, flood_threshold=20, flood_window=1.0, reply_window=2.0,
-                 stale_after=300.0, dedupe_seconds=10.0):
+                 stale_after=300.0, dedupe_seconds=10.0, repeat_threshold=3, repeat_window=60.0):
         self.whitelist = {ip: mac.lower() for ip, mac in (whitelist or {}).items()}
         self.flood_threshold = flood_threshold
         self.flood_window = flood_window
         self.reply_window = reply_window
         self.stale_after = stale_after
         self.dedupe_seconds = dedupe_seconds
+        self.repeat_threshold = repeat_threshold  # 0 disables the v2 rule
+        self.repeat_window = repeat_window
+        self._unsol = defaultdict(deque)  # (ip, mac) -> times of unsolicited replies
         self.table = {}                 # ip -> {"mac", "first", "last"}
         self.alerts = []
         self._requests = {}             # target ip -> time of last who-has
@@ -102,6 +110,15 @@ class ArpDetector:
             if asked is None or t - asked > self.reply_window:
                 self._alert(t, "Unsolicited ARP reply", "Medium" if changed else "Low", ip, mac,
                             f"{mac} announced {ip} is-at {mac} without a matching request", no)
+                if self.repeat_threshold:
+                    q = self._unsol[(ip, mac)]
+                    q.append(t)
+                    while q and t - q[0] > self.repeat_window:
+                        q.popleft()
+                    if len(q) >= self.repeat_threshold:
+                        self._alert(t, "Repeated unsolicited replies", "Medium", ip, mac,
+                                    f"{mac} sent {len(q)} unsolicited replies for {ip} within {self.repeat_window:g}s "
+                                    "(pattern of cache-poisoning tools)", no)
             else:
                 self._requests.pop(ip, None)
 
